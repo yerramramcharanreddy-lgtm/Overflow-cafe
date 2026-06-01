@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Overflow Cafe | Layout Mission</title>
+</head>
+<style>
+    .counter{
+        position: static;
+        background-color: blanchedalmond;
+        text-align: center;
+        text-transform: uppercase;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    .tip-jar{
+        position: relative;
+        background-color: aqua;
+        text-align: center;
+        padding:0px;
+        border: 10px;
+    }
+    .closed-sign{
+        text-align: center;
+        font-weight: bolder;
+    }
+    .nav-bar{
+        position: sticky;
+        text-align: center;
+    }
+    .fruit-fly{
+        position: fixed;
+        top: 20px;
+        left:890px;
+    }
+</style>
+<body>
+    <!-- 1. The main header (Static) -->
+    <header class="counter">
+        <h1>The Overflow Cafe</h1>
+    </header>
+
+    <!-- 2. The tip jar that needs moving (Relative) -->
+    <div class="tip-jar">
+        <p>Tips: $0.00</p>
+    </div>
+
+    <!-- 3. The navigation bar (Sticky) -->
+    <nav class="nav-bar">
+        <button>View Menu</button>
+        <button>About Us</button>
+    </nav>
+
+    <!-- 4. Long content to force scrolling -->
+    <main class="menu-list">
+        <h2>Our Menu</h2>
+        <p>Espresso - $5.00</p>
+        <p>Latte - $6.00</p>
+        <p>Cold Brew - $7.00</p>
+        <p>Mystery Beans - $10.00</p>
+        <p>Everything else is out of stock...</p>
+    </main>
+
+    <!-- 5. The annoying fruit fly (Fixed) -->
+    <div class="fruit-fly">
+        🪰
+    </div>
+
+    <!-- 6. The "Closed" sign (Absolute) -->
+    <div class="closed-sign">
+        <p>WE ARE CLOSED</p>
+    </div>
+</body>
+</html>
